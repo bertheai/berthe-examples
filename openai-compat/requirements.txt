@@ -1,0 +1,2 @@
+openai>=1.40
+berthe @ git+https://github.com/bertheai/berthe-python.git
