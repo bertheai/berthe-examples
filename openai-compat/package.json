@@ -1,0 +1,10 @@
+{
+  "name": "berthe-examples-openai-compat",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "berthe": "github:bertheai/berthe-js",
+    "openai": "^4.56.0"
+  }
+}

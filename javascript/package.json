@@ -1,0 +1,14 @@
+{
+  "name": "berthe-examples-javascript",
+  "private": true,
+  "type": "module",
+  "description": "JavaScript examples for the Berthe SDK",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "quickstart": "node quickstart.mjs",
+    "streaming": "node streaming.mjs"
+  },
+  "dependencies": {
+    "berthe": "github:bertheai/berthe-js"
+  }
+}
