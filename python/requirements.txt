@@ -1,0 +1,2 @@
+# Until the first PyPI release, install the SDK from GitHub.
+berthe @ git+https://github.com/bertheai/berthe-python.git
